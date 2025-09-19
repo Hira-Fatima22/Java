@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Preview Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Image Preview Gallery</h1>
+
+  <!-- Preview box -->
+  <div id="image">
+    Hover over an image below to display here.
+  </div>
+
+  <!-- Thumbnails -->
+  <div class="thumbs">
+    <img src="images/pic1.jpg" alt="Scenic mountain view"
+         onmouseover="upDate(this)" onmouseout="undo()">
+    <img src="images/pic2.jpg" alt="City skyline at sunset"
+         onmouseover="upDate(this)" onmouseout="undo()">
+    <img src="images/pic3.jpg" alt="Peaceful forest trail"
+         onmouseover="upDate(this)" onmouseout="undo()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
